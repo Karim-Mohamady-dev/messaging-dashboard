@@ -1,1 +1,262 @@
-{"actions":{"cancel":"Cancel","reset":"Reset demo data"},"app":{"name":"Ping","tagline":"Team Messaging"},"channelForm":{"added":"Channel created.","cancel":"Cancel","descLabel":"Description","descPlaceholder":"What is this channel about?","errorDuplicate":"A channel with that name already exists.","errorEmpty":"Give the channel a name.","nameLabel":"Channel name","namePlaceholder":"e.g. marketing","private":"Private","public":"Public","submit":"Create channel","title":"Create a channel","visibility":"Visibility"},"chat":{"attach":"Attach file","autoReplyNote":"Demo auto-reply: a teammate answers automatically in direct messages.","demoFile":"Demo attachment — no real file is uploaded.","emptyText":"Pick a channel or a direct message from the list to start chatting.","emptyTitle":"No conversation selected","fileNote":"Demo file","members":"members","send":"Send","today":"Today","typePlaceholder":"Write a message…","typing":"is typing…","you":"You"},"footer":{"demo":"Demo data — all teammates, channels and messages are fictional sample data.","madeWith":"Built with React, TypeScript, Vite and Tailwind CSS."},"header":{"greeting":"Good morning, Alex","subtitle":"Friday, 27 November 2026","title":"Messaging Dashboard"},"members":{"away":"Away","offline":"Offline","online":"Online","subtitle":"Who is around right now","title":"Team members","you":"You"},"search":{"hint":"Search across all conversations","noResults":"No messages match that search.","placeholder":"Search messages…","results":"results","title":"Search"},"sidebar":{"channels":"Channels","directMessages":"Direct messages","newChannel":"New channel"},"stats":{"channels":"Channels","channelsSub":"Including private ones","messages":"Messages","messagesSub":"Across all conversations","online":"Online now","onlineSub":"Teammates online","unread":"Unread","unreadSub":"Messages waiting for you"}}
+{
+  "nav": {
+    "product": "Product",
+    "features": "Channels",
+    "how": "Setup",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "cta": "Try it free",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "العربية"
+  },
+  "hero": {
+    "eyebrow": "Shared team inbox",
+    "title": "One inbox for WhatsApp, Instagram and email",
+    "subtitle": "Your customers write on whichever app they already have open. Relaydesk puts every conversation in one queue, assigns it to a person, and tells you how long each channel actually takes to answer.",
+    "proof": "WhatsApp, Instagram, Messenger, email, web chat",
+    "trust": "3,400 conversations a day across 180 shops",
+    "photoAlt": "A support agent answering customers on one screen",
+    "caption": "One queue, four channels, named agents"
+  },
+  "panel": {
+    "label": "Today",
+    "note": "The queue sorted by who has waited longest, with the channel on every row.",
+    "items": [
+      {
+        "name": "WhatsApp · Nada H.",
+        "meta": "Waiting 4m · order status",
+        "value": "Open"
+      },
+      {
+        "name": "Instagram · Omar S.",
+        "meta": "Waiting 11m · size question",
+        "value": "Assigned"
+      },
+      {
+        "name": "Email · Rania M.",
+        "meta": "Waiting 26m · refund",
+        "value": "Escalated"
+      },
+      {
+        "name": "Messenger · Youssef A.",
+        "meta": "Waiting 2m · delivery date",
+        "value": "Open"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "3,400",
+        "label": "conversations a day on the busiest shops"
+      },
+      {
+        "value": "4",
+        "label": "channels in one queue"
+      },
+      {
+        "value": "38s",
+        "label": "median first reply after setup"
+      },
+      {
+        "value": "0",
+        "label": "messages lost when an agent goes off shift"
+      }
+    ],
+    "note": "Nothing is answered twice because two agents opened the same thread."
+  },
+  "problem": {
+    "eyebrow": "Why Relaydesk",
+    "title": "Four apps, one customer, no record",
+    "text": "A question arrives on WhatsApp, gets answered on Instagram, and nobody can find it a week later. Two agents reply to the same person, or nobody does.",
+    "items": [
+      {
+        "title": "One queue",
+        "text": "Every channel lands in the same list, sorted by waiting time, not by which app was open."
+      },
+      {
+        "title": "One owner per thread",
+        "text": "When an agent opens a conversation it is locked to them, so two people never answer the same message."
+      },
+      {
+        "title": "A record you can read",
+        "text": "Every conversation keeps the customer, the order and the outcome, searchable months later."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "Channels",
+    "title": "Wherever they write",
+    "items": [
+      {
+        "title": "WhatsApp",
+        "text": "The official business API, with templates for order updates and a two-way thread per customer."
+      },
+      {
+        "title": "Instagram and Messenger",
+        "text": "Comments become DMs, and a DM becomes a ticket with the handle attached."
+      },
+      {
+        "title": "Email",
+        "text": "Your existing address, with replies threaded so the customer sees one conversation, not five."
+      },
+      {
+        "title": "Web chat",
+        "text": "A small widget that carries the basket, so the agent can see what the customer is looking at."
+      },
+      {
+        "title": "Assignment rules",
+        "text": "Route by channel, language or order value. Arabic threads go to the Arabic queue."
+      },
+      {
+        "title": "Reply-time report",
+        "text": "First reply and resolution time per channel, per agent, per hour of the day."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "Setup",
+    "title": "Live the same day",
+    "items": [
+      {
+        "title": "Connect the channels",
+        "text": "WhatsApp business number, Instagram account, email address. About ten minutes each."
+      },
+      {
+        "title": "Invite the team",
+        "text": "Agents get a login, a shift and a queue. No training session longer than twenty minutes."
+      },
+      {
+        "title": "Answer in one place",
+        "text": "From the first morning, every reply goes out from Relaydesk and is recorded once."
+      }
+    ]
+  },
+  "social": {
+    "eyebrow": "Customers",
+    "title": "Shops that stopped losing messages",
+    "items": [
+      {
+        "quote": "We were answering the same customer on three apps. Now there is one queue and I can see who has been waiting twelve minutes.",
+        "name": "Hala Kamel",
+        "role": "Customer Care Lead, Cairo",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "quote": "The Arabic and English queues split themselves. That alone saved us an agent.",
+        "name": "Omar Sabry",
+        "role": "E-commerce Manager",
+        "avatar": "avatar-2.jpg"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Per agent, all channels",
+    "subtitle": "Every plan includes every channel. You pay for the people answering.",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "yearlyNote": "two months free",
+    "note": "Prices in EGP per agent. Cancel any time.",
+    "popular": "Most shops",
+    "tiers": [
+      {
+        "name": "Starter",
+        "desc": "Two agents",
+        "priceMonthly": "EGP 690",
+        "priceYearly": "EGP 6,900",
+        "period": "per agent",
+        "features": [
+          "2 channels",
+          "Shared queue",
+          "Assignment rules",
+          "30-day history"
+        ],
+        "cta": "Try it free"
+      },
+      {
+        "name": "Shop",
+        "desc": "Up to ten",
+        "priceMonthly": "EGP 1,150",
+        "priceYearly": "EGP 11,500",
+        "period": "per agent",
+        "features": [
+          "All channels",
+          "Reply-time report",
+          "Escalations",
+          "Unlimited history"
+        ],
+        "cta": "Try it free"
+      },
+      {
+        "name": "Retail group",
+        "desc": "Several shops",
+        "priceMonthly": "EGP 1,900",
+        "priceYearly": "EGP 19,000",
+        "period": "per agent",
+        "features": [
+          "Per-shop queues",
+          "Roll-up reporting",
+          "API access",
+          "Named onboarding"
+        ],
+        "cta": "Talk to us"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Before you connect a number",
+    "items": [
+      {
+        "q": "Can I keep my WhatsApp number?",
+        "a": "Yes. We connect the official business API to your number. The app on your phone stops receiving, and everything moves to Relaydesk."
+      },
+      {
+        "q": "What if two agents open the same chat?",
+        "a": "The second one sees it is locked to the first, with their name on it, so nobody answers twice."
+      },
+      {
+        "q": "Do you store the conversations?",
+        "a": "Yes, on your plan's retention, and you can export or delete them at any time."
+      }
+    ]
+  },
+  "final": {
+    "title": "Try it free for 14 days",
+    "text": "Connect WhatsApp and email, invite two agents, and answer the next customer from one place.",
+    "cta": "Try it free",
+    "note": "14 days · No card · All channels included",
+    "photoAlt": "A customer writing to a shop from a phone"
+  },
+  "form": {
+    "label": "Work email",
+    "placeholder": "you@shop.com",
+    "button": "Try it free",
+    "errorRequired": "Enter your work email to start.",
+    "errorEmail": "That address does not look right. Check it and try again.",
+    "success": "Thanks. Your trial link is on its way.",
+    "privacyNote": "We use your email for the trial link and your account only."
+  },
+  "footer": {
+    "tagline": "One queue for WhatsApp, Instagram, Messenger and email, with a name on every conversation.",
+    "product": "Product",
+    "company": "Company",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "rights": "All rights reserved.",
+    "privacyText": "This is a demo product notice. Relaydesk keeps conversations on your plan's retention and exports on request.",
+    "termsText": "This is a demo product notice. Plans are billed per agent, monthly or yearly, cancellable any time."
+  },
+  "cookie": {
+    "text": "We use cookies to keep your queue open and remember your language.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "misc": {
+    "demo": "Demo product",
+    "backTop": "Back to top"
+  }
+}
